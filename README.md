@@ -207,8 +207,8 @@ This research is released under MIT License. Attribution appreciated.
 ```
 @misc{golden_ratio_bitcoin_2024,
   title={The Golden Ratio Signature in Bitcoin's Genesis},
-  author={Anonymous},
-  year={2024},
+  author={bwm},
+  year={2025},
   note={Mathematical analysis of self-referential temporal constants}
 }
 ```
